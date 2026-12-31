@@ -4,7 +4,7 @@ channels:
   - defaults
 dependencies:
   # Python e ferramentas básicas
-  - python=3.12
+  - python=3.11
   - pip
   - git
   - curl
